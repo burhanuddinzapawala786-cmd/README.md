@@ -2,9 +2,9 @@
 
 # BURHANUDDIN ZAPAWALA
 
-### Full Stack MERN Developer | System Design & Scalable Backend Architecture
+### Full Stack MERN Developer | Python & Agentic AI | System Design & Scalable Backend Architecture
 
-Backend Intern at **ProjectX (Dhundo, Real Estate SaaS)**, building real-time and scalable systems across the MERN stack.
+Backend Intern at **ProjectX (Dhundo, Real Estate SaaS)**, building real-time and scalable systems across the MERN stack, and building GenAI and agentic apps in Python.
 Pursuing a B.E. in Computer Engineering at SPPU, PVG College of Engineering, Nashik.
 
 <br/>
@@ -40,7 +40,7 @@ Pursuing a B.E. in Computer Engineering at SPPU, PVG College of Engineering, Nas
   <tr>
     <td align="center" width="180"><b>Languages</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" alt="JavaScript, TypeScript, HTML5, CSS3"/>
+      <img src="https://skillicons.dev/icons?i=js,ts,py,html,css&theme=dark" alt="JavaScript, TypeScript, Python, HTML5, CSS3"/>
     </td>
   </tr>
   <tr>
@@ -53,6 +53,16 @@ Pursuing a B.E. in Computer Engineering at SPPU, PVG College of Engineering, Nas
     <td align="center"><b>Backend</b></td>
     <td align="left">
       <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" width="48" height="48" alt="Socket.IO"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Python & Agentic AI</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python"/><img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48" alt="LangChain"/><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Gemini"/>
+      <br/>
+      <img src="https://img.shields.io/badge/Agentic_AI-00D9FF?style=flat-square&logoColor=black" alt="Agentic AI"/>
+      <img src="https://img.shields.io/badge/Generative_AI-8E75B2?style=flat-square" alt="Generative AI"/>
+      <img src="https://img.shields.io/badge/LLM_Apps-111111?style=flat-square" alt="LLM Apps"/>
     </td>
   </tr>
   <tr>
