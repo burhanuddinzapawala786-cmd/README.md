@@ -2,7 +2,7 @@
 
 # BURHANUDDIN ZAPAWALA
 
-### Full Stack MERN Developer | Python & Agentic AI | System Design & Scalable Backend Architecture
+### Full Stack MERN Developer | Python & GenAi | Learning Backend Systems
 
 Backend Intern at **ProjectX (Dhundo, Real Estate SaaS)**, building real-time and scalable systems across the MERN stack, and building GenAI and agentic apps in Python.
 Pursuing a B.E. in Computer Engineering at SPPU, PVG College of Engineering, Nashik.
